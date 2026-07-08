@@ -1,15 +1,13 @@
-# Audio-Reactive Blob
+# 3D POINT CLOUD
 
-A TouchDesigner project featuring a 3D point cloud blob that moves and deforms
-in response to music/audio input. It works with both video and still images as
+A TouchDesigner project featuring a 3D point cloud  that moves and deforms
+in response to your touch. It works with both video and still images as
 the source for the point cloud.
 
 ## About
 
 This project uses [TouchDesigner](https://derivative.ca/) to create a generative
-visual — a 3D point cloud "blob" that reacts to sound, driven by audio analysis
-(e.g. CHOPs reacting to frequency/amplitude) to animate the blob's movement and
-shape in real time. The point cloud can be generated from either a video feed
+visual — a 3D point cloud. The point cloud can be generated from either a video feed
 or a static image, making the effect flexible depending on the source material.
 
 ## Files
